@@ -6,11 +6,11 @@ A key design goal is to preserve the original order of JSON object keys. This ma
 
 ## Downloads
 
-You can [download the MacOS plugin directly here](Binairy/VBZS_JSON_fmplugin_macOS.zip?raw=1), it's codesigned and notarized. 
+You can [download the MacOS plugin directly here](Binairy/VBZS_JSON_fmplugin.zip?raw=1), it's codesigned and notarized. 
 
-To download [the Windows version please use this link](Binairy/VBZS_JSON_fmx64_Windows.zip?raw=1), codesigned.
+To download [the Windows version please use this link](Binairy/VBZS_JSON_fmx64.zip?raw=1), codesigned.
 
-For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](Binairy/VBZS_JSON_ubuntu_amd64.zip?raw=1) and [the other for Ubuntu 24.04 ARM64](Binairy/VBZS_JSON_ubuntu_arm64.zip?raw=1) 
+For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](Binairy/VBZS_JSON_amd64_fmx.zip?raw=1) and [the other for Ubuntu 24.04 ARM64](Binairy/VBZS_JSON_arm64_fmx.zip?raw=1) 
 
 The current version is 0.9.5.0
 
