@@ -6,18 +6,18 @@ A key design goal is to preserve the original order of JSON object keys. This ma
 
 ## Downloads
 
-You can [download the MacOS plugin directly here](Binairy/VBZS_JSON_fmplugin_macOS.zip), it's codesigned and notarized. 
+You can [download the MacOS plugin directly here](Binairy/VBZS_JSON_fmplugin_macOS.zip?raw=1), it's codesigned and notarized. 
 
-To download [the Windows version please use this link](Binairy/VBZS_JSON_fmx64_Windows.zip), codesigned.
+To download [the Windows version please use this link](Binairy/VBZS_JSON_fmx64_Windows.zip?raw=1), codesigned.
 
-For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](Binairy/VBZS_JSON_ubuntu_amd64.zip) and [the other for Ubuntu 24.04 ARM64](Binairy/VBZS_JSON_ubuntu_arm64.zip) 
+For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](Binairy/VBZS_JSON_ubuntu_amd64.zip?raw=1) and [the other for Ubuntu 24.04 ARM64](Binairy/VBZS_JSON_ubuntu_arm64.zip?raw=1) 
 
 The current version is 0.9.5.0
 
 
 ## Check your download
 
-Please use [the checksums provided in this file: SHA256SUMS](Binairy/SHA256SUMS) to check  any of the downloads, by placing the downloaded plugin and the [SHA256SUMS](Binairy/SHA256SUMS) in the same directory 
+Please use [the checksums provided in this file: SHA256SUMS](Binairy/SHA256SUMS?raw=1) to check  any of the downloads, by placing the downloaded plugin and the [SHA256SUMS](Binairy/SHA256SUMS?raw=1) in the same directory 
 
 and run a terminal/commandline with: ```sha256sum -c --ignore-missing SHA256SUMS``` 
 
